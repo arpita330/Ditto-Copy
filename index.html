@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot Creator</title>
+
+<!-- Premium Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:#05070d;
+    color:#fff;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* 🌈 Animated Glow Background */
+body::after{
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle at 30% 30%, rgba(255,140,0,0.15), transparent 40%),
+               radial-gradient(circle at 70% 70%, rgba(255,200,0,0.1), transparent 40%);
+    animation:moveGlow 12s infinite alternate;
+    z-index:0;
+}
+
+@keyframes moveGlow{
+    0%{transform:translate(0,0);}
+    100%{transform:translate(-10%,-10%);}
+}
+
+/* GRID BACKGROUND */
+body::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size:50px 50px;
+}
+
+/* ✨ FLOATING PARTICLES */
+.particles span{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:#ffb300;
+    border-radius:50%;
+    animation:float 8s linear infinite;
+    opacity:0.6;
+}
+
+@keyframes float{
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-10vh);}
+}
+
+/* CONTAINER */
+.container{
+    text-align:center;
+    max-width:900px;
+    padding:20px;
+    z-index:2;
+    animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:12px 35px;
+    border-radius:50px;
+    background:linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+    color:#f5c542;
+    font-size:14px;
+    letter-spacing:3px;
+    margin-bottom:25px;
+    position:relative;
+}
+
+.badge::before{
+    content:"";
+    width:10px;
+    height:10px;
+    background:#00ff88;
+    border-radius:50%;
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+/* SMALL TEXT */
+.small{
+    color:#ff9d00;
+    letter-spacing:5px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+/* MAIN HEADING */
+h1{
+    font-size:72px;
+    font-weight:900;
+    line-height:1.05;
+    letter-spacing:-1px;
+}
+
+/* GRADIENT TEXT */
+.gradient{
+    display:block;
+    font-size:80px;
+    background:linear-gradient(90deg,#ffcc00,#ff8c00);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* DESCRIPTION */
+.desc{
+    color:#9aa0a6;
+    font-size:18px;
+    max-width:650px;
+    margin:25px auto;
+    line-height:1.7;
+}
+
+/* BUTTONS */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:18px 45px;
+    border-radius:14px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* PRIMARY BUTTON */
+.primary{
+    background:linear-gradient(90deg,#ffcc00,#ff8c00);
+    color:#000;
+    box-shadow:0 0 25px rgba(255,170,0,0.6);
+}
+
+.primary:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 0 45px rgba(255,170,0,1);
+}
+
+/* SECONDARY BUTTON */
+.secondary{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.secondary:hover{
+    background:rgba(255,255,255,0.1);
+    transform:translateY(-3px);
+}
+
+/* SCROLL TEXT */
+.scroll{
+    position:absolute;
+    bottom:20px;
+    width:100%;
+    text-align:center;
+    color:#777;
+    font-size:12px;
+    letter-spacing:4px;
+    animation:blink 2s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0.3;}
+}
+
+/* 📱 MOBILE FIX */
+@media(max-width:600px){
+    h1{
+        font-size:42px;
+    }
+    .gradient{
+        font-size:46px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PARTICLES -->
+<div class="particles">
+    <span style="left:10%; animation-duration:6s;"></span>
+    <span style="left:25%; animation-duration:8s;"></span>
+    <span style="left:40%; animation-duration:5s;"></span>
+    <span style="left:60%; animation-duration:7s;"></span>
+    <span style="left:80%; animation-duration:6s;"></span>
+</div>
+
+<div class="container">
+
+    <div class="badge">
+        TELEGRAM BOT CREATOR · OFFICIALLY LIVE
+    </div>
+
+    <div class="small">⚡ POWERED BY TELEBOT CREATOR</div>
+
+    <h1>
+        Build Your Bot.
+        <span class="gradient">Own Your Business.</span>
+    </h1>
+
+    <p class="desc">
+        Ravi Maker Bot gives you the power to create fully functional Telegram bots —
+        payment collection, auto delivery, group management & more — in minutes, not months.
+    </p>
+
+    <div>
+        <div class="btn primary" onclick="window.location.href='https://t.me/your_bot'">
+            🤖 Launch Your Bot
+        </div><br>
+
+        <div class="btn secondary" onclick="window.location.href='https://t.me/your_channel'">
+            📢 Join Channel
+        </div>
+    </div>
+
+</div>
+
+<div class="scroll">SCROLL</div>
+
+</body>
+</html>
