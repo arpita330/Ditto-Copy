@@ -1,261 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bot Creator</title>
-
-<!-- Premium Font -->
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Montserrat',sans-serif;
-}
-
-body{
-    background:#05070d;
-    color:#fff;
-    height:100vh;
-    overflow:hidden;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-}
-
-/* 🌈 Animated Glow Background */
-body::after{
-    content:"";
-    position:absolute;
-    width:200%;
-    height:200%;
-    background:radial-gradient(circle at 30% 30%, rgba(255,140,0,0.15), transparent 40%),
-               radial-gradient(circle at 70% 70%, rgba(255,200,0,0.1), transparent 40%);
-    animation:moveGlow 12s infinite alternate;
-    z-index:0;
-}
-
-@keyframes moveGlow{
-    0%{transform:translate(0,0);}
-    100%{transform:translate(-10%,-10%);}
-}
-
-/* GRID BACKGROUND */
-body::before{
-    content:"";
-    position:absolute;
-    width:100%;
-    height:100%;
-    background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-                      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-    background-size:50px 50px;
-}
-
-/* ✨ FLOATING PARTICLES */
-.particles span{
-    position:absolute;
-    width:3px;
-    height:3px;
-    background:#ffb300;
-    border-radius:50%;
-    animation:float 8s linear infinite;
-    opacity:0.6;
-}
-
-@keyframes float{
-    from{transform:translateY(100vh);}
-    to{transform:translateY(-10vh);}
-}
-
-/* CONTAINER */
-.container{
-    text-align:center;
-    max-width:900px;
-    padding:20px;
-    z-index:2;
-    animation:fadeUp 1.2s ease;
-}
-
-@keyframes fadeUp{
-    from{
-        opacity:0;
-        transform:translateY(40px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-}
-
-/* BADGE */
-.badge{
-    display:inline-block;
-    padding:12px 35px;
-    border-radius:50px;
-    background:linear-gradient(90deg,#0f2027,#203a43,#2c5364);
-    color:#f5c542;
-    font-size:14px;
-    letter-spacing:3px;
-    margin-bottom:25px;
-    position:relative;
-}
-
-.badge::before{
-    content:"";
-    width:10px;
-    height:10px;
-    background:#00ff88;
-    border-radius:50%;
-    position:absolute;
-    left:15px;
-    top:50%;
-    transform:translateY(-50%);
-}
-
-/* SMALL TEXT */
-.small{
-    color:#ff9d00;
-    letter-spacing:5px;
-    font-size:14px;
-    margin-bottom:15px;
-}
-
-/* MAIN HEADING */
-h1{
-    font-size:72px;
-    font-weight:900;
-    line-height:1.05;
-    letter-spacing:-1px;
-}
-
-/* GRADIENT TEXT */
-.gradient{
-    display:block;
-    font-size:80px;
-    background:linear-gradient(90deg,#ffcc00,#ff8c00);
-    -webkit-background-clip:text;
-    -webkit-text-fill-color:transparent;
-}
-
-/* DESCRIPTION */
-.desc{
-    color:#9aa0a6;
-    font-size:18px;
-    max-width:650px;
-    margin:25px auto;
-    line-height:1.7;
-}
-
-/* BUTTONS */
-.btn{
-    display:inline-block;
-    margin-top:30px;
-    padding:18px 45px;
-    border-radius:14px;
-    font-size:18px;
-    font-weight:600;
-    cursor:pointer;
-    transition:0.3s;
-}
-
-/* PRIMARY BUTTON */
-.primary{
-    background:linear-gradient(90deg,#ffcc00,#ff8c00);
-    color:#000;
-    box-shadow:0 0 25px rgba(255,170,0,0.6);
-}
-
-.primary:hover{
-    transform:translateY(-4px) scale(1.05);
-    box-shadow:0 0 45px rgba(255,170,0,1);
-}
-
-/* SECONDARY BUTTON */
-.secondary{
-    background:rgba(255,255,255,0.05);
-    border:1px solid rgba(255,255,255,0.1);
-}
-
-.secondary:hover{
-    background:rgba(255,255,255,0.1);
-    transform:translateY(-3px);
-}
-
-/* SCROLL TEXT */
-.scroll{
-    position:absolute;
-    bottom:20px;
-    width:100%;
-    text-align:center;
-    color:#777;
-    font-size:12px;
-    letter-spacing:4px;
-    animation:blink 2s infinite;
-}
-
-@keyframes blink{
-    50%{opacity:0.3;}
-}
-
-/* 📱 MOBILE FIX */
-@media(max-width:600px){
-    h1{
-        font-size:42px;
-    }
-    .gradient{
-        font-size:46px;
-    }
-}
-
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravi Maker Bot — Build Your Telegram Business</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .neon-text { color: #d4af37; }
+        .glass-card { background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; }
+        .btn-gold { background: linear-gradient(90deg, #f1c40f 0%, #e67e22 100%); color: #000; font-weight: 700; }
+        .tag { font-size: 0.6rem; padding: 2px 8px; border-radius: 4px; font-weight: bold; }
+        h1, h2, h3 { font-weight: 900; letter-spacing: -0.05em; text-transform: uppercase; }
+        .number-bg { color: #1a1a1a; font-size: 5rem; font-weight: 900; line-height: 1; }
+    </style>
 </head>
+<body class="p-4 md:p-8">
 
-<body>
-
-<!-- PARTICLES -->
-<div class="particles">
-    <span style="left:10%; animation-duration:6s;"></span>
-    <span style="left:25%; animation-duration:8s;"></span>
-    <span style="left:40%; animation-duration:5s;"></span>
-    <span style="left:60%; animation-duration:7s;"></span>
-    <span style="left:80%; animation-duration:6s;"></span>
-</div>
-
-<div class="container">
-
-    <div class="badge">
-        TELEGRAM BOT CREATOR · OFFICIALLY LIVE
+    <div class="text-center text-gray-500 text-xs mb-8">
+        delivery, group management & more — in minutes, not months.
     </div>
 
-    <div class="small">⚡ POWERED BY TELEBOT CREATOR</div>
-
-    <h1>
-        Build Your Bot.
-        <span class="gradient">Own Your Business.</span>
-    </h1>
-
-    <p class="desc">
-        Kanha Maker Bot gives you the power to create fully functional Telegram bots —
-        payment collection, auto delivery, group management & more — in minutes, not months.
-    </p>
-
-    <div>
-        <div class="btn primary" onclick="window.location.href='https://t.me/Kanha_Official_Payment_Robot'">
+    <div class="flex flex-col items-center gap-4 mb-10">
+        <button class="btn-gold px-10 py-3 rounded-lg flex items-center gap-2">
             🤖 Launch Your Bot
-        </div><br>
-
-        <div class="btn secondary" onclick="window.location.href='https://t.me/III_KANHA_OFFICIAL_III'">
+        </button>
+        <button class="bg-zinc-900 border border-zinc-800 px-10 py-3 rounded-lg text-sm">
             📢 Join Channel
-        </div>
+        </button>
     </div>
 
-</div>
+    <div class="flex justify-center items-center gap-2 mb-20">
+        <span class="text-red-500 text-sm">📢</span>
+        <span class="neon-text font-bold text-sm">@RaviMakerOfficial</span>
+        <span class="text-green-500 text-sm">✅</span>
+    </div>
 
-<div class="scroll">SCROLL</div>
+    <section class="max-w-2xl mx-auto mb-24">
+        <p class="neon-text text-[10px] font-bold tracking-widest mb-4">— WHAT WE DO</p>
+        <h1 class="text-4xl md:text-5xl mb-6 leading-tight">Everything your Telegram business needs.</h1>
+        <p class="text-gray-400 text-sm mb-12">From first command to full automation — we handle the complexity so you can focus on growth.</p>
+
+        <div class="grid grid-cols-1 gap-y-12">
+            <div>
+                <h3 class="text-lg mb-2">Lightning Fast</h3>
+                <p class="text-gray-500 text-sm">Your bot goes live within minutes. No coding. No waiting. Just results.</p>
+            </div>
+            <div>
+                <h3 class="text-lg mb-2">🔒 Fully Secure</h3>
+                <p class="text-gray-500 text-sm">Built-in payment verification and anti-fraud systems protect every transaction.</p>
+            </div>
+            <div>
+                <h3 class="text-lg mb-2">AI-Powered</h3>
+                <p class="text-gray-500 text-sm">Our AI support bot resolves queries instantly, day or night, 365 days a year.</p>
+            </div>
+            <div>
+                <h3 class="text-lg mb-2">🌐 Always Online</h3>
+                <p class="text-gray-500 text-sm">Zero downtime infrastructure. Your bot stays active even when you're asleep.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-2xl mx-auto mb-24">
+        <p class="neon-text text-[10px] font-bold tracking-widest mb-4">— BOT CATALOG</p>
+        <h2 class="text-4xl mb-4 leading-tight">Pick your bot. We'll build it.</h2>
+        <p class="text-gray-500 text-sm mb-12">Six powerful bot categories — each crafted for a specific Telegram business use case.</p>
+
+        <div class="space-y-4">
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-red-950 text-red-500">MOST POPULAR</span>
+                <div class="mb-4">💳</div>
+                <h4 class="text-xl font-bold mb-2">Auto Payment Bot</h4>
+                <p class="text-gray-400 text-xs mb-4">Accept UPI payments, generate QR codes, confirm transactions automatically, and deliver access without lifting a finger.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">UPI / QR</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Auto Confirm</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Instant Receipt</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-yellow-950 text-yellow-600">PRO</span>
+                <div class="mb-4">🛒</div>
+                <h4 class="text-xl font-bold mb-2">Shop & Reseller Bot</h4>
+                <p class="text-gray-400 text-xs mb-4">Turn Telegram into your storefront. List products, take orders, and auto-deliver digital goods to paying customers.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Product Catalog</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Auto Delivery</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Order History</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-yellow-950 text-yellow-600">PRO</span>
+                <div class="mb-4">🧳</div>
+                <h4 class="text-xl font-bold mb-2">Subscription Bot</h4>
+                <p class="text-gray-400 text-xs mb-4">Monetize your channels and groups. Users pay → get access automatically → lose access when subscription expires.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Paid Channels</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Auto Verify</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Expiry Alert</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-red-950 text-red-500">IN DEMAND</span>
+                <div class="mb-4">👥</div>
+                <h4 class="text-xl font-bold mb-2">Group Management Bot</h4>
+                <p class="text-gray-400 text-xs mb-4">Keep your Telegram group clean and professional. Anti-spam, welcome messages, admin tools, and member tracking.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Anti-Spam</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Welcome Flow</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Admin Commands</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-yellow-950 text-yellow-600">PRO</span>
+                <div class="mb-4">🔔</div>
+                <h4 class="text-xl font-bold mb-2">Alert & Notifier Bot</h4>
+                <p class="text-gray-400 text-xs mb-4">Broadcast custom messages, price alerts, announcements, or reminders to thousands of users with one command.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Broadcast</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Scheduled</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Custom Format</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 relative">
+                <span class="absolute top-4 right-4 tag bg-green-950 text-green-500">NEW</span>
+                <div class="mb-4">🧠</div>
+                <h4 class="text-xl font-bold mb-2">AI Chatbot</h4>
+                <p class="text-gray-400 text-xs mb-4">Deploy an intelligent support assistant that answers questions, guides users, and resolves queries — automatically, 24/7.</p>
+                <div class="flex gap-2">
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">AI Powered</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">Custom Training</span>
+                    <span class="bg-zinc-900 border border-zinc-800 text-[10px] px-3 py-1 rounded">24/7 Active</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-2xl mx-auto mb-24">
+        <p class="neon-text text-[10px] font-bold tracking-widest mb-4">— OUR PROMISE</p>
+        <h2 class="text-4xl mb-16">Why thousands choose Ravi Maker Bot.</h2>
+        
+        <div class="space-y-12">
+            <div class="flex gap-6">
+                <span class="number-bg">01</span>
+                <div>
+                    <h4 class="text-lg font-bold mb-1">No Code. Ever.</h4>
+                    <p class="text-gray-500 text-sm">Create powerful bots through simple Telegram commands — zero programming knowledge required.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <span class="number-bg">02</span>
+                <div>
+                    <h4 class="text-lg font-bold mb-1">Real Human Support</h4>
+                    <p class="text-gray-500 text-sm">Stuck? Our team is available for personal, one-on-one support directly on Telegram.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <span class="number-bg">03</span>
+                <div>
+                    <h4 class="text-lg font-bold mb-1">AI Always On</h4>
+                    <p class="text-gray-500 text-sm">Our AI support bot handles common queries instantly, even at 3AM when we're offline.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <span class="number-bg">04</span>
+                <div>
+                    <h4 class="text-lg font-bold mb-1">Trusted Platform</h4>
+                    <p class="text-gray-500 text-sm">Built on Telebot Creator — a proven, reliable infrastructure used by creators across India.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-2xl mx-auto mb-24">
+        <p class="neon-text text-[10px] font-bold tracking-widest mb-4">— CONNECT</p>
+        <h2 class="text-4xl mb-1">We're one tap away.</h2>
+        <h2 class="text-4xl mb-6">We're one tap away.</h2>
+        <p class="text-gray-500 text-sm mb-12">Official updates, personal support, or instant AI help — choose your channel.</p>
+
+        <div class="space-y-3">
+            <div class="glass-card p-5 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <span class="text-xl">📢</span>
+                    <div>
+                        <p class="text-[9px] text-gray-600 uppercase font-bold tracking-tighter">OFFICIAL CHANNEL</p>
+                        <h5 class="text-sm font-bold">Ravi Maker Official</h5>
+                        <p class="text-blue-500 text-xs">@RaviMakerOfficial</p>
+                    </div>
+                </div>
+                <span class="text-gray-600">→</span>
+            </div>
+            <div class="glass-card p-5 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <span class="text-xl">🤖</span>
+                    <div>
+                        <p class="text-[9px] text-gray-600 uppercase font-bold tracking-tighter">MAIN BOT</p>
+                        <h5 class="text-sm font-bold">Ravi Maker Bot</h5>
+                        <p class="text-blue-500 text-xs">@Ravi_MakerBot</p>
+                    </div>
+                </div>
+                <span class="text-gray-600">→</span>
+            </div>
+            <div class="glass-card p-5 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <div class="w-8 h-8 rounded-full overflow-hidden bg-zinc-800">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ravi" alt="avatar">
+                    </div>
+                    <div>
+                        <p class="text-[9px] text-gray-600 uppercase font-bold tracking-tighter">PERSONAL SUPPORT</p>
+                        <h5 class="text-sm font-bold">Direct Help</h5>
+                        <p class="text-blue-500 text-xs">@MAKERBOTRAVIII</p>
+                    </div>
+                </div>
+                <span class="text-gray-600">→</span>
+            </div>
+            <div class="glass-card p-5 flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <span class="text-xl">🧠</span>
+                    <div>
+                        <p class="text-[9px] text-gray-600 uppercase font-bold tracking-tighter">AI SUPPORT - 24/7</p>
+                        <h5 class="text-sm font-bold">AI Support Bot</h5>
+                        <p class="text-blue-500 text-xs">@RaviMakerSupportBot</p>
+                    </div>
+                </div>
+                <span class="text-gray-600">→</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-2xl mx-auto text-center mb-24">
+        <p class="neon-text text-[10px] font-bold mb-4">READY TO START?</p>
+        <h2 class="text-3xl mb-4">Your bot is waiting for you.</h2>
+        <p class="text-gray-500 text-sm mb-10 px-8">Join thousands of creators who launched their Telegram business with Ravi Maker Bot.</p>
+        <button class="btn-gold px-12 py-4 rounded-lg text-lg">⚡ Get Started Free</button>
+    </section>
+
+    <footer class="max-w-2xl mx-auto pt-16 pb-10 border-t border-zinc-900 text-center">
+        <h2 class="text-xl mb-8">RAVI MAKER BOT</h2>
+        <div class="flex justify-center gap-6 text-xs text-gray-500 mb-10">
+            <a href="#">Channel</a>
+            <a href="#">Main Bot</a>
+            <a href="#">Support</a>
+            <a href="#">AI Bot</a>
+        </div>
+        <p class="text-gray-600 text-[10px]">© 2025 • All Rights Reserved</p>
+    </footer>
 
 </body>
 </html>
+
